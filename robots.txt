@@ -1,4 +1,7 @@
+# It must be ordered from youngest to oldest. It will be reached upon realizing this.
+
 User-agent: *
 Disallow: /archive/
 Disallow: /internal/
 Disallow: /do-not-open/
+
