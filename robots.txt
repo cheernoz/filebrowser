@@ -1,5 +1,4 @@
-# It must be ordered from youngest to oldest. It will be reached upon realizing this.
-# This secret is scattered across the three subjects.
+# The secret is scattered across the three subjects.
 
 User-agent: *
 Disallow: /archive/
